@@ -2,15 +2,14 @@
   "https://jellycat.com/heart-dragon/": {
     "in_stock": false,
     "name": "Heart Dragon",
-    "checked": 1795979353,
+    "checked": 1795979725,
     "pending": false,
-    "last_unverified": 1795979538,
-    "note": "no product data on page (removed or changed?)"
+    "last_unverified": 1795979538
   },
   "https://jellycat.com/lazulia-dragon/": {
     "in_stock": false,
     "name": "Lazulia Dragon",
-    "checked": 1795979538,
+    "checked": 1795979725,
     "pending": false,
     "last_unverified": 1795978991
   },
@@ -19,20 +18,20 @@
     "name": "Malachy Dragon",
     "checked": 1795979538,
     "pending": false,
-    "last_unverified": 1795978991
+    "last_unverified": 1795979725,
+    "note": "no product data on page (removed or changed?)"
   },
   "https://jellycat.com/persimmon-dragon/": {
     "in_stock": false,
     "name": "Persimmon Dragon",
-    "checked": 1795979353,
+    "checked": 1795979725,
     "pending": false,
-    "last_unverified": 1795979538,
-    "note": "no product data on page (removed or changed?)"
+    "last_unverified": 1795979538
   },
   "https://jellycat.com/sage-dragon/": {
     "in_stock": false,
     "name": "Sage Dragon (retired)",
-    "checked": 1795979538,
+    "checked": 1795979725,
     "pending": false,
     "last_unverified": 1795978991
   },
@@ -41,41 +40,41 @@
     "name": "Sky Dragon",
     "checked": 1795979538,
     "pending": false,
-    "last_unverified": 1795978991
+    "last_unverified": 1795979725,
+    "note": "no product data on page (removed or changed?)"
   },
   "https://jellycat.com/snow-dragon/": {
     "in_stock": false,
     "name": "Snow Dragon",
-    "checked": 1795979538,
+    "checked": 1795979725,
     "pending": false,
     "last_unverified": 1795978991
   },
   "https://jellycat.com/dexter-dragon/": {
     "in_stock": false,
     "name": "Dexter Dragon",
-    "checked": 1795979538,
+    "checked": 1795979725,
     "pending": false,
     "last_unverified": 1795978991
   },
   "https://jellycat.com/lavender-dragon/": {
     "in_stock": false,
     "name": "Lavender Dragon",
-    "checked": 1795979353,
+    "checked": 1795979725,
     "pending": false,
-    "last_unverified": 1795979538,
-    "note": "no product data on page (removed or changed?)"
+    "last_unverified": 1795979538
   },
   "https://jellycat.com/golden-dragon/": {
     "in_stock": false,
     "name": "Golden Dragon (retired)",
-    "checked": 1795979538,
+    "checked": 1795979725,
     "pending": false,
     "last_unverified": 1795978991
   },
   "https://jellycat.com/onyx-dragon/": {
     "in_stock": false,
     "name": "Onyx Dragon (retired)",
-    "checked": 1795979538,
+    "checked": 1795979725,
     "pending": false,
     "last_unverified": 1795978991
   },
@@ -84,7 +83,8 @@
     "name": "Rose Dragon (retired)",
     "checked": 1795979538,
     "pending": false,
-    "last_unverified": 1795978991
+    "last_unverified": 1795979725,
+    "note": "no product data on page (removed or changed?)"
   },
   "_meta": {
     "discovered": [
